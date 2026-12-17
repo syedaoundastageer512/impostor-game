@@ -151,7 +151,7 @@ nav a:focus-visible::after { transform: scaleX(1); }
 
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { line-height: 1.03; letter-spacing: -.045em; }
-h1 { max-width: 730px; margin-bottom: 20px; font-size: clamp(2.5rem, 8.2vw, 5.6rem); text-wrap: balance; }
+h1 { max-width: 730px; margin-bottom: 20px; font-size: clamp(3rem, 8.2vw, 5.6rem); text-wrap: balance; }
 h1::first-line { color: var(--text); }
 h2 { font-size: clamp(2rem, 6vw, 3.45rem); }
 h3 { font-size: 1.18rem; }
@@ -182,7 +182,7 @@ h3 { font-size: 1.18rem; }
 .signal-one { right: 1%; top: 19%; color: var(--lime); transform: rotate(4deg); }
 .signal-two { left: 0; bottom: 13%; color: #d6baff; transform: rotate(-3deg); }
 
-.game-shell, .content-section, .about-section { width: min(calc(100% - 32px), 1120px); margin: 50px auto; }
+.game-shell, .content-section, .about-section { width: min(calc(100% - 24px), 1120px); margin: 50px auto; }
 .game-shell {
   position: relative;
   padding: clamp(20px, 5vw, 50px);
@@ -597,7 +597,7 @@ footer p { margin: 0; text-align: right; }
   .brand { gap: 7px; font-size: .9rem; }
   .brand-mark { width: 34px; height: 34px; border-radius: 11px; }
   .site-header nav { display: none; }
-  h1 { font-size: clamp(2.15rem, 12.5vw, 2.5rem); }
+  h1 { font-size: clamp(2.55rem, 15vw, 3rem); }
   .hero-art { min-height: 225px; overflow: hidden; }
   .signal { display: none; }
   .orbit-one { width: 220px; height: 150px; }
@@ -658,7 +658,7 @@ footer p { margin: 0; text-align: right; }
 .article .guide-list li { margin: 0; padding: 15px 17px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--panel); }
 .article .article-cta { margin-top: 24px; }
 @media (max-width: 700px) {
-  .article { width: min(100% - 24px, 980px); padding-top: 16px; }
+  .article { width: min(100% - 24px, 860px); padding-top: 16px; }
   .article section { margin-bottom: 34px; }
   .article .guide-list { grid-template-columns: 1fr; }
   .article th, .article td { padding: 11px 13px; }
