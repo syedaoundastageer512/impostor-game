@@ -667,3 +667,10 @@ footer p { margin: 0; text-align: right; }
   .article p, .article ul { font-size: 1rem; }
   .article table { min-width: 460px; }
 }
+
+.article a.button { display: inline-flex; align-items: center; color: #11150a; text-decoration: none; }
+.article a.button:hover { color: #11150a; }
+.article ul.guide-list { padding-left: 0; list-style: none; }
+
+
+
