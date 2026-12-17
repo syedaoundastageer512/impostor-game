@@ -693,3 +693,11 @@ footer p { margin: 0; text-align: right; }
 
 
 
+@media (min-width: 701px) {
+  .hero-art { min-height: 300px; }
+  .game-shell { margin-top: 16px; }
+}
+
+
+
+
