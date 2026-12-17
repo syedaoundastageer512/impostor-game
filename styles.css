@@ -151,7 +151,7 @@ nav a:focus-visible::after { transform: scaleX(1); }
 
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { line-height: 1.03; letter-spacing: -.045em; }
-h1 { max-width: 730px; margin-bottom: 20px; font-size: clamp(3rem, 10vw, 6.8rem); text-wrap: balance; }
+h1 { max-width: 730px; margin-bottom: 20px; font-size: clamp(2.5rem, 8.2vw, 5.6rem); text-wrap: balance; }
 h1::first-line { color: var(--text); }
 h2 { font-size: clamp(2rem, 6vw, 3.45rem); }
 h3 { font-size: 1.18rem; }
@@ -597,7 +597,7 @@ footer p { margin: 0; text-align: right; }
   .brand { gap: 7px; font-size: .9rem; }
   .brand-mark { width: 34px; height: 34px; border-radius: 11px; }
   .site-header nav { display: none; }
-  h1 { font-size: clamp(2.55rem, 15vw, 3rem); }
+  h1 { font-size: clamp(2.15rem, 12.5vw, 2.5rem); }
   .hero-art { min-height: 225px; overflow: hidden; }
   .signal { display: none; }
   .orbit-one { width: 220px; height: 150px; }
