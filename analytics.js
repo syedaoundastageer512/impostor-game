@@ -66,7 +66,7 @@
   document.addEventListener('click', function (event) {
     var button = event.target.closest ? event.target.closest('button') : null;
     if (!button || !button.id) return;
-    if (button.id === 'play-again' || button.id === 'restart-round' || button.id === 'restart-interrupted') {
+    if (button.id === 'play-again' || button.id === 'restart-round' || button.id === ) {
       gameActive = true;
       completedThisRound = false;
       send('game_restart', { category: selectedCategories() });
