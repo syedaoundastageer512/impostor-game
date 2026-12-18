@@ -811,7 +811,7 @@ footer { margin-top: 64px; padding: 36px 0 calc(28px + env(safe-area-inset-botto
     margin-inline: 0;
     text-align: left;
   }
-  .hero-cta { align-self: flex-start; }
+  .hero-cta { align-self: flex-start; margin-inline: 0; }
   .hero-copy .trust-list { justify-content: flex-start; }
   .hero-art {
     width: 100%;
