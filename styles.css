@@ -324,7 +324,7 @@ h3 { font-size: 1.18rem; }
 }
 .role-flow-panel h2 { margin-bottom: 13px; }
 .role-flow-panel > p:not(.eyebrow, .role-progress, .phase-note, .privacy-note) {
-  max-width: 540px;
+  max-width: 540px; padding-inline: 0;
   margin-inline: auto;
   color: var(--muted);
   font-family: ui-sans-serif, system-ui, sans-serif;
@@ -807,7 +807,7 @@ footer { margin-top: 64px; padding: 36px 0 calc(28px + env(safe-area-inset-botto
     text-align: left;
   }
   .hero-intro {
-    max-width: 540px;
+    max-width: 540px; padding-inline: 0;
     margin-inline: 0;
     text-align: left;
   }
