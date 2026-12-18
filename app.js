@@ -41,6 +41,7 @@ const defaultSettings = Object.freeze({
 });
 
 const elements = {
+  heroStartGame: document.querySelector("#hero-start-game"),
   form: document.querySelector("#setup-form"),
   playerList: document.querySelector("#player-list"),
   playerCount: document.querySelector("#player-count"),
@@ -136,6 +137,14 @@ let timerEndTime = null;
 let timerRemainingMs = 0;
 let audioContext = null;
 let restartReturnFocus = null;
+
+function trackEvent(name) {
+  if (typeof globalThis.gtag === "function") {
+    globalThis.gtag("event", name);
+  } else if (Array.isArray(globalThis.dataLayer)) {
+    globalThis.dataLayer.push({ event: name });
+  }
+}
 
 function safeStorageRead(key, storage = localStorage) {
   try { return storage.getItem(key); } catch { return null; }
@@ -445,6 +454,7 @@ function createRound(previousRound = null) {
 
 function startRound(previousRound = null) {
   createRound(previousRound);
+  trackEvent("game_start");
   safeStorageWrite(ROUND_MARKER_KEY, "role-reveal", sessionStorage);
   playSound("soft");
   showHandoff();
@@ -760,6 +770,12 @@ elements.form.addEventListener("submit", event => {
   if (!validateSetup()) return;
   saveSettings();
   startRound();
+});
+
+elements.heroStartGame.addEventListener("click", () => {
+  trackEvent("start_game_click");
+  document.querySelector("#game-setup").scrollIntoView({ behavior: "smooth", block: "start" });
+  window.setTimeout(() => document.querySelector("#player-0")?.focus(), 450);
 });
 
 elements.clearSettings.addEventListener("click", () => {
