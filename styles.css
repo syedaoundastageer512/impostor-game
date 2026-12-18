@@ -157,6 +157,8 @@ h1::first-line { color: var(--text); }
 h2 { font-size: clamp(2rem, 6vw, 3.45rem); }
 h3 { font-size: 1.18rem; }
 .hero-intro { max-width: 650px; color: var(--muted); font: 500 clamp(1.03rem, 2.5vw, 1.24rem)/1.65 ui-sans-serif, system-ui, sans-serif; }
+.hero-summary { max-width: 650px; margin: 16px auto 0; padding: 14px 16px; border: 1px solid rgba(202,255,61,.2); border-radius: var(--radius-md); background: rgba(202,255,61,.055); color: var(--muted); font: 500 .98rem/1.6 ui-sans-serif, system-ui, sans-serif; text-align: left; }
+.hero-summary strong { color: var(--lime); }
 .hero-cta {
   display: inline-flex;
   min-width: 220px;
@@ -691,6 +693,9 @@ footer p { margin: 0; text-align: right; }
   .article section { margin-bottom: 34px; }
   .article .guide-list { grid-template-columns: 1fr; }
   .article th, .article td { padding: 11px 13px; }
+  footer { width: min(calc(100% - 24px), var(--max)); display: grid; gap: 26px; }
+  .footer-nav { width: 100%; }
+  .footer-note { max-width: none; margin-top: 0; text-align: left; }
 }
 @media (max-width: 420px) {
   .article p, .article ul { font-size: 1rem; }
@@ -700,6 +705,24 @@ footer p { margin: 0; text-align: right; }
 .article a.button { display: inline-flex; align-items: center; color: #11150a; text-decoration: none; }
 .article a.button:hover { color: #11150a; }
 .article ul.guide-list { padding-left: 0; list-style: none; }
+
+.faq-list { display: grid; gap: 10px; }
+.faq-list details { border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--panel); }
+.faq-list summary { display: flex; min-height: 52px; padding: 15px 18px; align-items: center; justify-content: space-between; gap: 16px; color: var(--text); font-weight: 800; list-style: none; cursor: pointer; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; flex: 0 0 auto; color: var(--lime); font-size: 1.35rem; line-height: 1; }
+.faq-list details[open] summary::after { content: "–"; }
+.faq-list details p { margin: 0; padding: 0 18px 17px; }
+
+footer { margin-top: 64px; padding: 36px 0 calc(28px + env(safe-area-inset-bottom)); align-items: flex-start; border-top: 1px solid var(--line); color: var(--muted); }
+.footer-brand { max-width: 290px; }
+.footer-brand p, .footer-note { margin: 14px 0 0; font-size: .92rem; line-height: 1.6; }
+.footer-nav { display: grid; grid-template-columns: repeat(2, minmax(130px, 1fr)); gap: 32px; }
+.footer-nav div { display: grid; gap: 8px; align-content: start; }
+.footer-nav h2 { margin: 0 0 5px; color: var(--text); font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; }
+.footer-nav a { color: var(--muted); font-size: .93rem; text-decoration: none; }
+.footer-nav a:hover, .footer-nav a:focus-visible { color: var(--lime); }
+.footer-note { max-width: 190px; margin-top: 0; text-align: right; }
 
 
 
