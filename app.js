@@ -771,10 +771,24 @@ elements.form.addEventListener("submit", event => {
   startRound();
 });
 
+function focusSetupField() {
+  const setup = document.querySelector("#game-setup");
+  const target = document.querySelector("#setup-form [aria-invalid=\"true\"]") || document.querySelector("#player-0");
+  setup?.scrollIntoView({ behavior: "smooth", block: "start" });
+  window.setTimeout(() => target?.focus({ preventScroll: true }), 450);
+}
+
 elements.heroStartGame.addEventListener("click", () => {
   trackEvent("start_game_click");
-  document.querySelector("#game-setup").scrollIntoView({ behavior: "smooth", block: "start" });
-  window.setTimeout(() => document.querySelector("#player-0")?.focus(), 450);
+
+  // Keep an active round intact; the hero action should never create a duplicate round.
+  if (appState !== APP_STATES.SETUP) {
+    document.querySelector("#game-setup")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
+
+  elements.form.requestSubmit();
+  if (appState === APP_STATES.SETUP) focusSetupField();
 });
 
 elements.clearSettings.addEventListener("click", () => {
