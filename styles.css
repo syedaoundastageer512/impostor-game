@@ -849,7 +849,7 @@ footer { margin-top: 64px; padding: 36px 0 calc(28px + env(safe-area-inset-botto
 }
 
 @media (min-width: 900px) {
-  .hero-copy > p { padding-inline: 0; margin-inline: 0; text-align: left; }
+  .hero .hero-copy > p.hero-intro { padding-inline: 0 !important; margin-inline: 0 !important; text-align: left; }
 }
 
 
