@@ -454,7 +454,6 @@ function createRound(previousRound = null) {
 
 function startRound(previousRound = null) {
   createRound(previousRound);
-  trackEvent("game_start");
   safeStorageWrite(ROUND_MARKER_KEY, "role-reveal", sessionStorage);
   playSound("soft");
   showHandoff();

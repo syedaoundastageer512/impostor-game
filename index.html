@@ -3,24 +3,24 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="description" content="Play a free imposter game with 3–12 friends. Add names, pass the phone, reveal the secret word, discuss, and vote—no download or account needed.">
+    <meta name="description" content="Play the Imposter Game online for free with 3–12 players. Guess the secret word, spot the imposter, and challenge your friends. No download required.">
     <meta name="robots" content="index,follow">
     <meta name="theme-color" content="#090b18">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Imposter Game – Play the Free Word Game Online">
-    <meta property="og:description" content="Play a free imposter game with 3–12 friends. Add names, pass the phone, reveal the secret word, discuss, and vote—no download or account needed.">
+    <link rel="canonical" href="https://impostergameonline.store/">    <meta property="og:type" content="website">    <meta property="og:url" content="https://impostergameonline.store/">
+    <meta property="og:title" content="Imposter Game Online – Play Free With Friends">
+    <meta property="og:description" content="Play the Imposter Game online for free with 3–12 players. Guess the secret word, spot the imposter, and challenge your friends. No download required.">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Imposter Game – Play the Free Word Game Online">
-    <meta name="twitter:description" content="Play a free imposter game with 3–12 friends. Add names, pass the phone, reveal the secret word, discuss, and vote—no download or account needed.">
-    <title>Imposter Game – Play the Free Word Game Online</title>
+    <meta name="twitter:title" content="Imposter Game Online – Play Free With Friends">
+    <meta name="twitter:description" content="Play the Imposter Game online for free with 3–12 players. Guess the secret word, spot the imposter, and challenge your friends. No download required.">
+    <title>Imposter Game Online – Play Free With Friends</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=5">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        "name": "Imposter Game",
-        "description": "A free pass-the-phone social deduction word game for 3–12 players.",
+        "name": "Imposter Game", "url": "https://impostergameonline.store/",
+        "description": "Play the Imposter Game online for free with 3–12 players. Guess the secret word, spot the imposter, and challenge your friends. No download required.",
         "applicationCategory": "GameApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires a modern web browser with JavaScript enabled.",
@@ -33,8 +33,8 @@
         }
       }
     </script>
-    <script src="words.js" defer></script>
-    <script src="app.js" defer></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});window.__loadGA=function(){if(window.__gaLoaded)return;window.__gaLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-1DG4KKVVE9';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-1DG4KKVVE9');};try{if(localStorage.getItem('ga-consent')==='granted'){gtag('consent','update',{analytics_storage:'granted'});window.__loadGA();}}catch(e){}</script> <script src="words.js" defer></script>
+    <script src="app.js" defer></script> <script src="analytics.js?v=3" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#game-setup">Skip to game setup</a>
@@ -68,7 +68,7 @@
         <div class="hero-copy">
           <p class="eyebrow">One phone. One secret. One suspicious friend.</p>
           <h1 id="page-title">Imposter Game Online – <span class="hero-heading-accent">Play Free With Friends</span></h1>
-          <p class="hero-intro">Set up a fast, free word game for 3–12 people. Add your crew, choose your categories, then pass the phone and find the imposter.</p>
+          <p class="hero-intro">Play the Imposter Game online for free with 3–12 players. Choose a category, pass the phone, give clues, and find out who doesn't know the secret word. If you're the imposter, bluff your way through the round without getting caught.</p><p class="hero-intro">Play with friends and family at parties, sleepovers, or game nights. No app download is required.</p>
           <button class="button button-primary hero-cta" id="hero-start-game" type="button">Start Game <span aria-hidden="true">→</span></button>
           <ul class="trust-list" aria-label="Game benefits">
             <li>No account</li>
@@ -86,7 +86,7 @@
         </div>
       </section>
 
-      <section class="game-shell" id="game-setup" aria-labelledby="setup-title">
+      <div class="article-game-heading"><h2>Play the Imposter Game</h2></div><section class="game-shell" id="game-setup" aria-labelledby="setup-title">
         <p id="game-announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
         <div id="interrupted-panel" class="status-panel" hidden tabindex="-1">
           <p class="eyebrow">Round interrupted</p>
@@ -319,51 +319,295 @@
         </noscript>
       </section>
 
-      <section class="content-section" id="how-to-play" aria-labelledby="how-title">
-        <div class="section-heading">
-          <p class="eyebrow">The quick briefing</p>
-          <h2 id="how-title">How to Play the Imposter Game</h2>
-          <p>This imposter word game turns one shared device into a quick social deduction game. Gather your group, keep each role private, and follow four simple steps to find the imposter.</p>
-        </div>
-        <ol class="steps">
-          <li><span class="step-number">01</span><h3>Set up your group</h3><p>Add 3–12 unique player names and choose one or more word categories. The optional discussion timer can be set to 1, 2, 3, or 5 minutes.</p></li>
-          <li><span class="step-number">02</span><h3>Pass the phone</h3><p>Hand the device to each player in order. Most players privately see the same secret word. One player sees only that they are the imposter and must keep that role hidden.</p></li>
-          <li><span class="step-number">03</span><h3>Give clues</h3><p>Take turns giving a short clue without saying the secret word. Innocent players show that they know the answer, while the imposter listens carefully and tries to blend in.</p></li>
-          <li><span class="step-number">04</span><h3>Discuss and vote</h3><p>Compare clues, discuss who seems suspicious, and vote privately. If the imposter alone receives the most votes, the crew wins. An innocent plurality or any tie gives the imposter the win.</p></li>
-        </ol>
-      </section>
+            <p class="article-note">Add your players, select a word category, and start the game. Keep your word and role hidden from other players.</p>
 
-      <section class="about-section" aria-labelledby="about-title">
-        <div>
-          <p class="eyebrow">No prep required</p>
-          <h2 id="about-title">A social deduction game made for the room</h2>
-        </div>
-        <p>Imposter Game is a local pass the phone game for friends, families, classmates, and coworkers. Everyone plays face to face while the browser handles secret roles, the optional timer, private voting, and results. After a round, choose Play Again to keep the same names and settings with a new word and imposter. New Setup lets you edit the group, while Restart asks for confirmation before returning to setup. No account or networked room is required.</p>
-      </section>
+      <article class="article">
+        <section>
+          <h2>What Is the Imposter Game?</h2>
+          <p>The Imposter Game is a social deduction word game in which most players receive the same secret word, while the imposter doesn't know it.</p>
+          <p>Each player gives a clue related to the word. The imposter must listen to the other players and come up with a believable clue without knowing the answer.</p>
+          <p>After everyone gives a clue, players discuss their suspicions and vote for the person they believe is the imposter.</p>
+          <h3>How the Imposter Word Game Works</h3>
+          <p>Suppose the secret word is pizza.</p>
+          <ul>
+            <li>Player 1: Cheese</li>
+            <li>Player 2: Delivery</li>
+            <li>Player 3: Slice</li>
+            <li>Player 4: Dinner</li>
+          </ul>
+          <p>Player 4 could be the imposter. Their clue fits the topic but doesn't necessarily prove they know the secret word.</p>
+          <p>The group must decide who is bluffing.</p>
+          <h3>The Role of the Imposter</h3>
+          <p>Pretend you know the secret word. Listen to other players, give a believable clue, and avoid getting caught.</p>
+          <h3>The Role of the Other Players</h3>
+          <p>Give clues that show you know the word without revealing it. Watch for vague, unrelated, or repeated answers.</p>
+        </section>
 
-      <section class="content-section faq-section" id="faq" aria-labelledby="faq-title">
-        <div class="section-heading">
-          <p class="eyebrow">Case notes</p>
-          <h2 id="faq-title">Frequently Asked Questions</h2>
-        </div>
-        <div class="faq-list">
-          <details><summary>What is the imposter game?</summary><p>The imposter game is a party word game and social deduction game. Most players receive the same secret word, but one hidden imposter does not. Players give clues, discuss the answers, and try to identify who is bluffing.</p></details>
-          <details><summary>How do you play the imposter word game?</summary><p>Add your players, select categories, and start the round. Pass the device so everyone can reveal and hide a private role. Give one clue each without saying the secret word, discuss the clues, then pass the device again so every player can cast one private vote.</p></details>
-          <details><summary>How many players do you need?</summary><p>This version supports 3–12 players. Everyone should be in the same place and share one phone, tablet, or computer. Each player needs a unique name so private turns and vote totals remain clear.</p></details>
-          <details><summary>Is the game free, and does it require a download or account?</summary><p>Yes, the game is free to play in a modern browser. It does not require a download, installation, payment, or account. Once the static game files have loaded, the core round does not depend on a gameplay server.</p></details>
-          <details><summary>What does the imposter see?</summary><p>The imposter sees only that they are the imposter. They do not see the secret word or receive a hint. All other players see the same word and should hide it before passing the device.</p></details>
-          <details><summary>How do voting and ties work?</summary><p>Voting uses the same private pass-the-phone pattern as role reveals. Every player votes once and may vote for anyone, including themselves. Totals stay hidden until voting ends. The crew wins only when the imposter is the sole player with the highest total; an innocent plurality or any tie means the imposter wins.</p></details>
-          <details><summary>Can children or families play?</summary><p>Yes. The familiar word categories and simple clue format make it suitable for many family groups. Adults can choose categories appropriate for their players and help younger children understand that clues should describe the word without saying it directly.</p></details>
-          <details><summary>Does the game work on iPhone, Android, tablets, and computers?</summary><p>Yes. The responsive browser layout is designed for current iPhone and Android phones, tablets, laptops, and desktop computers. A phone is often easiest to pass around, but touch, mouse, and keyboard controls are supported.</p></details>
-          <details><summary>Are names or votes sent to a server?</summary><p>No. Gameplay is local to the device. Names, selected categories, and timer preferences may be saved in that browser for convenience. Secret roles and votes stay in temporary game memory and are not stored as round history or sent to a game server.</p></details>
-          <details><summary>Can friends play remotely?</summary><p>Not in this local-only version. It is designed as a face-to-face pass the phone game, so everyone should be together and use the same device. There are no online rooms, room codes, remote lobbies, or accounts.</p></details>
-        </div>
-      </section>
+        <section id="how-to-play">
+          <h2>How to Play the Imposter Game</h2>
+          <h3>1. Add Your Players</h3>
+          <p>Enter the names of 3–12 players using a shared phone, tablet, or computer.</p>
+          <h3>2. Choose a Word Category</h3>
+          <p>Select a word category that everyone understands. Food, animals, sports, and everyday objects are good choices for beginners.</p>
+          <h3>3. Reveal the Secret Word or Role</h3>
+          <p>Pass the device around so each player can privately check their secret word or imposter role.</p>
+          <h3>4. Give One Clue Each</h3>
+          <p>Take turns giving one word or a short phrase related to the secret word. Don't say the actual word or make your clue too obvious.</p>
+          <h3>5. Discuss and Vote</h3>
+          <p>Discuss everyone's clues and ask questions. Vote for the player you think is the imposter.</p>
+          <h3>6. Reveal the Imposter</h3>
+          <p>Find out whether your group voted for the right person. Start another round with a new secret word.</p>
+        </section>
+        <section id="rules">
+          <h2>Imposter Game Rules</h2>
+          <h3>Player and Imposter Requirements</h3>
+          <p>The game supports 3–12 players. One imposter is recommended for beginners. Larger groups can try multiple imposters if the game settings allow it.</p>
+          <h3>Clue Giving Rules</h3>
+          <ul>
+            <li>Give one clue per turn.</li>
+            <li>Never reveal or spell the secret word.</li>
+            <li>Don't repeat another player's clue.</li>
+            <li>Keep your role hidden until the round ends.</li>
+            <li>Avoid showing your screen to other players.</li>
+          </ul>
+          <h3>Discussion and Voting Rules</h3>
+          <p>After the clue round, players can question each other before voting.</p>
+          <p>Here are some questions you can ask:</p>
+          <ul>
+            <li>How does your clue relate to the word?</li>
+            <li>Why did you choose that clue?</li>
+            <li>Can you explain your answer without saying the word?</li>
+          </ul>
+          <p>If the vote ends in a tie, hold another vote or play an additional clue round.</p>
+          <h3>How to Win</h3>
+          <p>The players win by correctly identifying the imposter.</p>
+          <p>The imposter wins by avoiding detection.</p>
+          <p>As an optional rule, a caught imposter can get one final chance to guess the secret word and win the round.</p>
+          <h3>Optional Rules and Game Variations</h3>
+          <p>Change the rules to make each round different.</p>
+          <ul>
+            <li>Set a discussion time limit.</li>
+            <li>Allow two rounds of clues.</li>
+            <li>Choose more difficult words.</li>
+            <li>Give the imposter a hint.</li>
+            <li>Play with multiple imposters.</li>
+            <li>Try a moderated round where everyone is an imposter.</li>
+          </ul>
+          <p>Agree on the rules before starting.</p>
+        </section>
+
+        <section>
+          <h2>Free Imposter Game Generator</h2>
+          <p>The Imposter Game generator selects secret words and assigns player roles, so you don't need to prepare cards or choose an imposter manually.</p>
+          <h3>How the Word Generator Works</h3>
+          <p>Choose a category and start the game. Pass the device around so each player can check their role privately.</p>
+          <p>Most players receive the same secret word. The imposter must give clues without knowing it.</p>
+          <h3>Random Words and Role Selection</h3>
+          <p>Start a new round to get another word and role assignment. Random selection makes it harder to predict who the imposter will be.</p>
+          <h3>Playing With Hints and Custom Words</h3>
+          <p>An imposter hint provides limited information about the secret word.</p>
+          <p>For example, if the secret word is pancake, the hint could be breakfast.</p>
+          <p>You can also prepare a custom word list and ask someone outside the game to assign roles if custom words aren't supported in the game settings.</p>
+        </section>
+        <section id="word-categories">
+          <h2>Imposter Game Word Categories</h2>
+          <p>Choose words that everyone recognizes but that allow different clues.</p>
+          <p>Here are some word ideas for your next game.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Category</th><th>Example Words</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Everyday Objects</td><td>Backpack, umbrella, flashlight</td></tr>
+                <tr><td>Food and Drinks</td><td>Pizza, taco, popcorn, lemonade</td></tr>
+                <tr><td>Animals</td><td>Penguin, dolphin, elephant</td></tr>
+                <tr><td>Nature</td><td>Volcano, waterfall, forest</td></tr>
+                <tr><td>Movies and Entertainment</td><td>Cinema, superhero, concert</td></tr>
+                <tr><td>Countries and Geography</td><td>Canada, desert, island</td></tr>
+                <tr><td>Sports</td><td>Basketball, soccer, touchdown</td></tr>
+                <tr><td>Funny Words</td><td>Mustache, hiccup, rubber duck</td></tr>
+                <tr><td>Hard Words</td><td>Jealousy, camouflage, coincidence</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>These are suggested word ideas rather than a complete list of built-in game categories.</p>
+          <h3>Easy Imposter Game Words</h3>
+          <p>Use familiar foods, animals, colors, and household objects when playing with children or beginners.</p>
+          <h3 id="hard-words">Hard Imposter Game Words</h3>
+          <p>Try abstract ideas, emotions, famous people, or words with several possible meanings.</p>
+          <h3 id="funny-words">Funny Imposter Game Words</h3>
+          <p>Words such as underwear, hiccup, rubber duck, and mustache can lead to funny clues and unexpected answers.</p>
+          <h3>NFL and NBA Imposter Game Words</h3>
+          <p>Sports fans can create themed rounds using football teams, basketball players, positions, stadiums, and sports terminology.</p>
+        </section>
+
+        <section>
+          <h2>Different Ways to Play the Imposter Game</h2>
+          <h3>Pass the Phone With Friends</h3>
+          <p>Gather around one device and take turns checking your roles. Give clues, discuss suspicious answers, and vote in person.</p>
+          <h3>Playing With Friends in Different Locations</h3>
+          <p>This version uses one shared device. However, you can adapt the game for a video call by asking a host to send each player their role privately.</p>
+          <p>Give clues and vote during the call without sharing the secret word.</p>
+          <h3>Family Game Night</h3>
+          <p>Choose simple words that both children and adults understand. Younger players can give short phrases instead of single-word clues.</p>
+          <h3>Classroom and School Activities</h3>
+          <p>Teachers can use the Imposter Word Game for vocabulary practice, classroom icebreakers, and group activities.</p>
+          <p>Choose words related to the subject students are studying and follow school rules for website access.</p>
+          <h3>Parties and Large Groups</h3>
+          <p>The Imposter Game works well at birthday parties, sleepovers, and social gatherings.</p>
+          <p>For groups larger than 12 people, divide players into smaller groups or rotate players between rounds.</p>
+          <h3>Team Building and Social Events</h3>
+          <p>Use familiar, work-friendly categories for office gatherings, team-building activities, and reunions.</p>
+        </section>
+        <section id="tips">
+          <h2>Tips and Strategies to Win the Imposter Game</h2>
+          <h3>How to Win as the Imposter</h3>
+          <ul>
+            <li>Listen carefully to other players.</li>
+            <li>Look for connections between their clues.</li>
+            <li>Give a short, believable answer.</li>
+            <li>Avoid repeating another player's clue.</li>
+            <li>Stay consistent when someone questions you.</li>
+          </ul>
+          <h3>How to Identify the Imposter</h3>
+          <p>Look for clues that are too vague, unrelated, or similar to previous answers.</p>
+          <p>Ask suspicious players to explain their clues without revealing the secret word.</p>
+          <p>Don't assume someone is the imposter simply because they're nervous or quiet.</p>
+          <h3>How to Give Clever Clues</h3>
+          <p>Think about the word's appearance, purpose, location, material, or common associations.</p>
+          <p>For example, if the secret word is umbrella, saying folds may be less revealing than saying rain.</p>
+          <h3>Common Mistakes to Avoid</h3>
+          <ul>
+            <li>Giving away the secret word too early.</li>
+            <li>Making random accusations.</li>
+            <li>Repeating clues from other players.</li>
+            <li>Showing your role to someone else.</li>
+            <li>Changing your explanation when questioned.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Why Play Our Free Online Imposter Game?</h2>
+          <h3>Play Directly in Your Browser</h3>
+          <p>Open the Imposter Game in your web browser without installing an app.</p>
+          <h3>Use Your Phone, Tablet  or Computer</h3>
+          <p>Use a shared device that allows each player to check their role privately.</p>
+          <h3>Quick Game Setup</h3>
+          <p>Add players, choose a category, and start playing. No printed cards or handwritten word lists are needed.</p>
+          <h3>Customize the Rules for Your Group</h3>
+          <p>Choose easy or difficult categories, add optional hints, set discussion limits, or change the voting rules to suit your group.</p>
+        </section>
+
+        <section>
+          <h2>Imposter Game vs. Among Us</h2>
+          <p>Both games involve finding an imposter, but their gameplay is different.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Imposter Game</th><th>Among Us</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Secret word game</td><td>Multiplayer video game</td></tr>
+                <tr><td>Players give verbal clues</td><td>Players complete tasks</td></tr>
+                <tr><td>Focuses on bluffing and discussion</td><td>Focuses on tasks and deception</td></tr>
+                <tr><td>Uses a shared-device format</td><td>Uses separate player controls</td></tr>
+                <tr><td>Players vote based on clues</td><td>Players vote based on suspicious behavior</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The Imposter Word Game focuses on conversation, secret words, and guessing who is bluffing.</p>
+        </section>
+        <section id="faq">
+          <h2>Frequently Asked Questions</h2>
+          <h3>Is the Imposter Game free to play?</h3>
+          <p>Yes. You can play the Imposter Game online for free using your web browser.</p>
+          <h3>Is it spelled imposter or impostor?</h3>
+          <p>Both spellings are correct. Imposter and impostor refer to someone pretending to be someone they aren't.</p>
+          <h3>How many people do you need to play?</h3>
+          <p>You need at least three players. This version supports up to 12 players.</p>
+          <h3>Can two people play the Imposter Game?</h3>
+          <p>No. The standard version requires at least three players.</p>
+          <h3>Do I need to download an app?</h3>
+          <p>No. You can play directly in your browser without downloading an app.</p>
+          <h3>Can I play the Imposter Game online with friends?</h3>
+          <p>Yes. Friends can play together using one shared device. Players in different locations can use a video call with a host who assigns roles privately.</p>
+          <h3>Is the Imposter Game unblocked at school?</h3>
+          <p>Access depends on your school's internet restrictions. Check your school's website-access policy before playing.</p>
+          <h3>What should you say when you are the imposter?</h3>
+          <p>Listen to the other players and give a clue that fits their answers without being too specific.</p>
+          <h3>What should you say when you know the word?</h3>
+          <p>Give a clue related to the word's features, uses, or associations without revealing the answer.</p>
+          <h3>How do imposter hints work?</h3>
+          <p>A hint gives the imposter limited information about the secret word, such as its general category.</p>
+          <h3>Can you play with multiple imposters or no imposters?</h3>
+          <p>Yes, as a game variation, provided the settings support multiple imposters or a host assigns the roles manually.</p>
+          <p>Yes, as an optional moderated variation in which every player receives the same secret word.</p>
+          <h3>Can I add my own words?</h3>
+          <p>You can create a custom word list for a moderated round. Check the game settings for built-in custom word options.</p>
+          <h3>What happens if I refresh the page during a game?</h3>
+          <p>Refreshing or closing the page may reset your current game. Finish the round before refreshing.</p>
+          <h3>Does the Imposter Game work on iPhone and Android?</h3>
+          <p>You can access the browser-based game on iPhone and Android devices without installing a separate app.</p>
+          <h3>How long does an Imposter Game round last?</h3>
+          <p>The length depends on the number of players, clue rounds, and discussion time. Set a time limit if you prefer shorter rounds.</p>
+          <h3>What are the best Imposter Game categories?</h3>
+          <p>Food, animals, sports, movies, and everyday objects are good starting points. Experienced players can try harder words and specialized categories.</p>
+        </section>
+        <section>
+          <h2>Imposter Game Guides and Resources</h2>
+          <p>Find more word ideas, rules, and strategies for your next game.</p>
+          <ul class="guide-list">
+            <li><a href="#how-to-play">How to Play the Imposter Game</a></li>
+            <li><a href="#word-categories">Imposter Game Words and Categories</a></li>
+            <li><a href="#funny-words">Funny Imposter Game Words</a></li>
+            <li><a href="#hard-words">Hard Imposter Game Words</a></li>
+            <li><a href="#rules">Imposter Game Rules</a></li>
+            <li><a href="#tips">Imposter Game Tips and Strategies</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Ready to Find the Imposter?</h2>
+          <p>Gather your friends, choose a category, and find out who's bluffing.</p>
+          <p>Play the Imposter Game online for free.</p>
+          <p class="article-cta"><a class="button button-primary button-large" href="#game-setup">Play Imposter Game Now</a></p>
+        </section>
+      </article>
     </main>
 
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Is the Imposter Game free to play?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can play the Imposter Game online for free using your web browser." } },
+          { "@type": "Question", "name": "Is it spelled imposter or impostor?", "acceptedAnswer": { "@type": "Answer", "text": "Both spellings are correct. Imposter and impostor refer to someone pretending to be someone they aren't." } },
+          { "@type": "Question", "name": "How many people do you need to play?", "acceptedAnswer": { "@type": "Answer", "text": "You need at least three players. This version supports up to 12 players." } },
+          { "@type": "Question", "name": "Can two people play the Imposter Game?", "acceptedAnswer": { "@type": "Answer", "text": "No. The standard version requires at least three players." } },
+          { "@type": "Question", "name": "Do I need to download an app?", "acceptedAnswer": { "@type": "Answer", "text": "No. You can play directly in your browser without downloading an app." } },
+          { "@type": "Question", "name": "Can I play the Imposter Game online with friends?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Friends can play together using one shared device. Players in different locations can use a video call with a host who assigns roles privately." } },
+          { "@type": "Question", "name": "Is the Imposter Game unblocked at school?", "acceptedAnswer": { "@type": "Answer", "text": "Access depends on your school's internet restrictions. Check your school's website-access policy before playing." } },
+          { "@type": "Question", "name": "What should you say when you are the imposter?", "acceptedAnswer": { "@type": "Answer", "text": "Listen to the other players and give a clue that fits their answers without being too specific." } },
+          { "@type": "Question", "name": "What should you say when you know the word?", "acceptedAnswer": { "@type": "Answer", "text": "Give a clue related to the word's features, uses, or associations without revealing the answer." } },
+          { "@type": "Question", "name": "How do imposter hints work?", "acceptedAnswer": { "@type": "Answer", "text": "A hint gives the imposter limited information about the secret word, such as its general category." } },
+          { "@type": "Question", "name": "Can you play with multiple imposters or no imposters?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a game variation, provided the settings support multiple imposters or a host assigns the roles manually. Yes, as an optional moderated variation in which every player receives the same secret word." } },
+          { "@type": "Question", "name": "Can I add my own words?", "acceptedAnswer": { "@type": "Answer", "text": "You can create a custom word list for a moderated round. Check the game settings for built-in custom word options." } },
+          { "@type": "Question", "name": "What happens if I refresh the page during a game?", "acceptedAnswer": { "@type": "Answer", "text": "Refreshing or closing the page may reset your current game. Finish the round before refreshing." } },
+          { "@type": "Question", "name": "Does the Imposter Game work on iPhone and Android?", "acceptedAnswer": { "@type": "Answer", "text": "You can access the browser-based game on iPhone and Android devices without installing a separate app." } },
+          { "@type": "Question", "name": "How long does an Imposter Game round last?", "acceptedAnswer": { "@type": "Answer", "text": "The length depends on the number of players, clue rounds, and discussion time. Set a time limit if you prefer shorter rounds." } },
+          { "@type": "Question", "name": "What are the best Imposter Game categories?", "acceptedAnswer": { "@type": "Answer", "text": "Food, animals, sports, movies, and everyday objects are good starting points. Experienced players can try harder words and specialized categories." } }
+        ]
+      }
+    </script>
+
     <footer>
-      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span></span><span>Imposter Game</span></a>
+      <a class="brand" href="#top" aria-label="Imposter Game home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+        <span>Imposter Game</span>
+      </a>
       <p>Free browser play. No account. Setup stays on your device.</p>
+
     </footer>
   </body>
 </html>
