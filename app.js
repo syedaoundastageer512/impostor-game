@@ -19,16 +19,16 @@ const APP_STATES = Object.freeze({
   INTERRUPTED: "interrupted"
 });
 
-const categories = [
-  { id: "all", name: "All Categories", icon: "✦" },
-  { id: "everyday", name: "Everyday Things", icon: "⌂" },
-  { id: "food", name: "Food & Drinks", icon: "◒" },
-  { id: "animals", name: "Animals", icon: "◇" },
-  { id: "places", name: "Places", icon: "⌖" },
-  { id: "movies", name: "Movies & TV", icon: "▷" },
-  { id: "sports", name: "Sports", icon: "●" },
-  { id: "jobs", name: "Jobs", icon: "□" },
-  { id: "nature", name: "Nature", icon: "⌁" }
+/* Category icons: inline Lucide SVG paths (ISC licence, https://lucide.dev), 20px, stroke-width 2, currentColor. */ const categories = [
+  { id: "all", name: "All Categories", icon: /* LayoutGrid */ '<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>' },
+  { id: "everyday", name: "Everyday Things", icon: /* House */ '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>' },
+  { id: "food", name: "Food & Drinks", icon: /* Utensils */ '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>' },
+  { id: "animals", name: "Animals", icon: /* PawPrint */ '<circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>' },
+  { id: "places", name: "Places", icon: /* MapPin */ '<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/>' },
+  { id: "movies", name: "Movies & TV", icon: /* Clapperboard */ '<path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>' },
+  { id: "sports", name: "Sports", icon: /* Trophy */ '<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>' },
+  { id: "jobs", name: "Jobs", icon: /* BriefcaseBusiness */ '<path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/>' },
+  { id: "nature", name: "Nature", icon: /* Trees */ '<path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M7 16v6"/><path d="M13 19v3"/><path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5"/>' }
 ];
 
 const defaultSettings = Object.freeze({
@@ -300,7 +300,7 @@ function makeCategoryOption(category) {
   const icon = document.createElement("span");
   icon.className = "category-icon";
   icon.setAttribute("aria-hidden", "true");
-  icon.textContent = category.icon;
+  icon.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + category.icon + '</svg>';
   const name = document.createElement("span");
   name.textContent = category.name;
   label.append(icon, name);
