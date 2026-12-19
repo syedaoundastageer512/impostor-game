@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://impostergameonline.store/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -27,5 +27,29 @@
   <url>
     <loc>https://impostergameonline.store/how-to-play-imposter-game/</loc>
     <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-play-imposter-game/how-to-play-imposter-game.webp</image:loc>
+      <image:title>How to play the Imposter Game in seven steps with secret word and imposter cards</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-play-imposter-game/add-players.webp</image:loc>
+      <image:title>Imposter Game setup showing six players and the Add Player option</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-play-imposter-game/pick-categories.webp</image:loc>
+      <image:title>Imposter Game word categories with Food and Drinks selected</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-play-imposter-game/secret-word-and-imposter.webp</image:loc>
+      <image:title>Secret word card showing popcorn beside the imposter role card</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-play-imposter-game/popcorn-clues.webp</image:loc>
+      <image:title>Six players giving clues for popcorn in an Imposter Game example round</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-play-imposter-game/voting-results.webp</image:loc>
+      <image:title>Imposter Game voting results showing Sam with four votes and Ben with two</image:title>
+    </image:image>
   </url>
 </urlset>
