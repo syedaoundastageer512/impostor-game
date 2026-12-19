@@ -18,6 +18,12 @@
 - [750 Imposter Game Words: Easy, Funny, and Hard Ideas](https://impostergameonline.store/imposter-game-words/): 750 word and phrase ideas across 25 lists of 30, covering categories, difficulty levels, themed rounds, similar word pairs, hints, and example clues. These lists are for hosting your own rounds and may differ from the words built into the browser game.
 - [Word lists in Markdown](https://impostergameonline.store/imposter-game-words/index.md): the full word lists as plain Markdown.
 
+## Questions
+
+- [250 Imposter Game Questions for Friends, Family, and Parties](https://impostergameonline.store/imposter-game-questions/): 190 discussion questions for secret word rounds plus 30 question pairs for the paper or private-message version where one player gets a different question, with an example round, hosting tips, and a free 24-page printable PDF. The browser game itself doesn't have a question mode; the paired version uses paper slips or private messages.
+- [Questions in Markdown](https://impostergameonline.store/imposter-game-questions/index.md): the full question lists as plain Markdown.
+- [Printable questions PDF](https://impostergameonline.store/printables/imposter-game-questions.pdf): all 250 questions as printable cards and host sheets, US Letter.
+
 ## How a round works
 
 1. Enter 3–12 player names on one shared device.
