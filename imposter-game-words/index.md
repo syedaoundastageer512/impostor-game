@@ -205,6 +205,8 @@ Keep the word list hidden during the round.
 
 For the similar-word version, give the imposter a related word instead.
 
+For another way to play, try these [250 Imposter Game questions](https://impostergameonline.store/imposter-game-questions/) with your friends.
+
 ## Examples of Good Imposter Game Clues
 
 If the secret word is “popcorn,” say “movie” rather than “popped corn.” Give enough information to show you know the word without revealing it.
