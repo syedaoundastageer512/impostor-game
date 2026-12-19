@@ -56,6 +56,8 @@ Go around the table once. Each person says one word. Try to give a clue that mak
 
 Give everyone a turn before you start asking questions. An early explanation can give the rest of the table better clues than the ones they'd planned to use.
 
+If you're unsure what to ask before voting, try these [Imposter Game questions](https://impostergameonline.store/imposter-game-questions/).
+
 ### 7. Vote
 
 Pass the phone around for a private vote. Check the result together. Whoever went first gets a break next round. Start with the person on their left.
