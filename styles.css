@@ -861,3 +861,27 @@ footer { margin-top: 64px; padding: 36px 0 calc(28px + env(safe-area-inset-botto
 @media (max-width: 699px) {
   .footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 }
+
+/* Social profiles: header icons, footer Follow column, Contact page pills. */
+.header-social { display: flex; gap: 6px; align-items: center; }
+.header-social a { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; color: var(--muted); text-decoration: none; }
+.header-social a:hover, .header-social a:focus-visible { color: var(--lime); }
+.footer-nav { grid-template-columns: repeat(4, minmax(105px, 1fr)); gap: 24px; }
+.footer-social a { display: inline-flex; align-items: center; gap: 8px; min-height: 28px; }
+.footer-social a svg { flex: none; }
+.social-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.social-links a { display: inline-flex; align-items: center; gap: 7px; padding: 9px 13px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: .88rem; font-weight: 600; line-height: 1; text-decoration: none; }
+.social-links a svg { flex: none; }
+.social-links a:hover, .social-links a:focus-visible { color: var(--lime); border-color: var(--lime); }
+@media (max-width: 1020px) and (min-width: 701px) {
+  footer { flex-wrap: wrap; }
+  .footer-nav { width: 100%; order: 3; }
+}
+@media (max-width: 699px) {
+  .footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; }
+  .header-social { gap: 2px; }
+  .header-social a { width: 34px; height: 34px; }
+}
+@media (max-width: 640px) {
+  .site-header nav { display: none; }
+}
