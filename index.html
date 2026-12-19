@@ -7,6 +7,8 @@
     <meta name="robots" content="index,follow">
     <meta name="theme-color" content="#090b18">
     <link rel="canonical" href="https://impostergameonline.store/">
+    <link rel="alternate" type="text/markdown" href="https://impostergameonline.store/index.md" title="Markdown version">
+    <link rel="alternate" type="text/plain" href="https://impostergameonline.store/llms.txt" title="llms.txt">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://impostergameonline.store/">
     <meta property="og:site_name" content="Imposter Game Online">
@@ -17,14 +19,20 @@
     <meta name="twitter:description" content="Play the Imposter Game online for free with 3–12 players. Guess the secret word, spot the imposter, and challenge your friends. No download required.">
     <title>Imposter Game Online – Play Free With Friends</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=15">
+    <link rel="stylesheet" href="styles.css?v=16">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
+        "@type": ["WebApplication", "VideoGame"],
+        "@id": "https://impostergameonline.store/#game",
         "name": "Imposter Game", "url": "https://impostergameonline.store/",
+        "publisher": { "@id": "https://impostergameonline.store/#organization" },
         "description": "Play the Imposter Game online for free with 3–12 players. Guess the secret word, spot the imposter, and challenge your friends. No download required.",
         "applicationCategory": "GameApplication",
+        "genre": "Social deduction word game",
+        "gamePlatform": "Web browser",
+        "playMode": "MultiPlayer",
+        "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 3, "maxValue": 12 },
         "operatingSystem": "Any",
         "browserRequirements": "Requires a modern web browser with JavaScript enabled.",
         "inLanguage": "en-US",
@@ -34,6 +42,46 @@
           "price": 0,
           "priceCurrency": "USD"
         }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://impostergameonline.store/#webpage",
+            "url": "https://impostergameonline.store/",
+            "name": "Imposter Game Online – Play Free With Friends",
+            "description": "Play the Imposter Game online for free with 3–12 players. Guess the secret word, spot the imposter, and challenge your friends. No download required.",
+            "inLanguage": "en-US",
+            "isPartOf": { "@id": "https://impostergameonline.store/#website" },
+            "about": { "@id": "https://impostergameonline.store/#game" },
+            "publisher": { "@id": "https://impostergameonline.store/#organization" }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://impostergameonline.store/#website",
+            "url": "https://impostergameonline.store/",
+            "name": "Imposter Game Online",
+            "description": "Play the Imposter Game online for free with 3–12 players. Guess the secret word, spot the imposter, and challenge your friends. No download required.",
+            "inLanguage": "en-US",
+            "publisher": { "@id": "https://impostergameonline.store/#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://impostergameonline.store/#organization",
+            "name": "Imposter Game Online",
+            "url": "https://impostergameonline.store/",
+            "email": "support@impostergameonline.store",
+            "sameAs": ["https://www.pinterest.com/impostergameonline/"],
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://impostergameonline.store/favicon.svg"
+            },
+            "description": "Imposter Game Online publishes a free browser imposter word game for 3–12 players on one shared device, along with rules, strategies, and word lists. No account or download is required."
+          }
+        ]
       }
     </script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});window.__loadGA=function(){if(window.__gaLoaded)return;window.__gaLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-1DG4KKVVE9';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-1DG4KKVVE9');};try{if(localStorage.getItem('ga-consent')==='granted'){gtag('consent','update',{analytics_storage:'granted'});window.__loadGA();}}catch(e){}</script> <script src="words.js?v=20261218" defer></script>
@@ -600,7 +648,7 @@
       <nav class="footer-nav" aria-label="Footer navigation">
         <div><h2>Play</h2><a href="#game-setup">Start a game</a><a href="#how-to-play">How to play</a><a href="#rules">Game rules</a></div>
         <div><h2>Resources</h2><a href="#word-categories">Categories</a><a href="#tips">Tips and strategies</a><a href="#faq">FAQ</a></div>
-      </nav>
+      <div><h2>Site</h2><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-conditions/">Terms and Conditions</a><a href="https://www.pinterest.com/impostergameonline/" target="_blank" rel="me noopener">Pinterest</a></div></nav>
       <p class="footer-note">Setup stays on your device. © 2026 Imposter Game Online.</p>
     </footer>
   </body>

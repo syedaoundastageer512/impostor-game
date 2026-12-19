@@ -855,3 +855,9 @@ footer { margin-top: 64px; padding: 36px 0 calc(28px + env(safe-area-inset-botto
 
 
 
+
+/* Three-column footer nav: Play, Resources, Site. Footer only. */
+.footer-nav { grid-template-columns: repeat(3, minmax(115px, 1fr)); gap: 28px; }
+@media (max-width: 699px) {
+  .footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+}

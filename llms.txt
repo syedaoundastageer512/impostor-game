@@ -1,0 +1,46 @@
+# Imposter Game Online
+
+> A free pass-and-play imposter word game for 3–12 players on one shared phone, tablet, or computer. Everyone except one player sees the same secret word, players give clues, then the group votes for whoever seems to be bluffing. No account, no download, and nothing to install.
+
+## The game
+
+- [Play the Imposter Game](https://impostergameonline.store/#game-setup): the interactive game setup. It needs a browser with JavaScript. Add player names, pick word categories, optionally set a discussion timer, then pass the device around so each person can privately reveal their role.
+- [Homepage](https://impostergameonline.store/): the game, plus rules, strategies, word category ideas, and answers to common questions.
+- [Homepage in Markdown](https://impostergameonline.store/index.md): the same article content as plain Markdown, without the interactive game interface.
+
+## Word lists
+
+- [750 Imposter Game Words: Easy, Funny, and Hard Ideas](https://impostergameonline.store/imposter-game-words/): 750 word and phrase ideas across 25 lists of 30, covering categories, difficulty levels, themed rounds, similar word pairs, hints, and example clues. These lists are for hosting your own rounds and may differ from the words built into the browser game.
+- [Word lists in Markdown](https://impostergameonline.store/imposter-game-words/index.md): the full word lists as plain Markdown.
+
+## How a round works
+
+1. Enter 3–12 player names on one shared device.
+2. Choose one or more word categories and, if you want one, a discussion timer of 1, 2, 3, or 5 minutes.
+3. The game picks a secret word and one imposter at random. Players pass the device around and hold to reveal their role privately. The imposter doesn't see the word.
+4. Each player gives one clue related to the word without saying it. The game names a first speaker.
+5. The group discusses the clues, then everyone votes privately on the same device.
+6. The game reveals the imposter, the secret word, and the vote totals. The group wins by voting for the imposter; the imposter wins by avoiding detection.
+
+## Facts about this version
+
+- Players: 3 to 12, in person, sharing one device. There's no online multiplayer and no rooms or codes. Groups in different places can adapt it with a video call and a host who assigns roles privately.
+- Categories in the game: Everyday Things, Food & Drinks, Animals, Places, Movies & TV, Sports, Jobs, and Nature, with an All Categories option. Each category has 25 built-in secret words, 200 in total.
+- One imposter per round, chosen at random. Multiple imposters, hints, and custom words appear on the site as house-rule variations for moderated rounds, not as settings in the browser game.
+- Price: free. No account, no app download, no printed cards.
+- Player names and setup settings are saved in the visitor's own browser so a group doesn't retype them each round. Secret roles and votes aren't saved, and setup data isn't sent to a server. "Clear saved settings" removes the saved setup.
+- The game runs in a modern browser on phone, tablet, or computer, including iPhone and Android.
+- Spelling: the site uses "imposter". "Impostor" means the same thing.
+
+## About and contact
+
+- [About](https://impostergameonline.store/about/): what Imposter Game Online is, what the browser version does, and how it treats your group's data.
+- [Contact](https://impostergameonline.store/contact/): email support@impostergameonline.store for questions, word list ideas, or a problem with a page.
+- [Pinterest](https://www.pinterest.com/impostergameonline/): the official Imposter Game Online profile.
+- [Privacy Policy](https://impostergameonline.store/privacy-policy/): what stays in your browser, and the analytics that only load if you accept them.
+- [Terms and Conditions](https://impostergameonline.store/terms-and-conditions/): the short terms for using this free game.
+
+## Other files
+
+- [Sitemap](https://impostergameonline.store/sitemap.xml): all public pages.
+- [Robots](https://impostergameonline.store/robots.txt): crawling rules.
