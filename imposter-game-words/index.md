@@ -1,5 +1,7 @@
 # 750 Imposter Game Words: Easy, Funny, and Hard Ideas
 
+![750 Imposter Game words with easy, funny, and hard ideas for game night](https://impostergameonline.store/images/imposter-game-words/750-imposter-game-words.webp)
+
 > This is the Markdown version of https://impostergameonline.store/imposter-game-words/ . Word lists below use “ · ” between ideas so entries that contain commas stay intact.
 
 Choose from 750 imposter game words and phrases across 25 lists. Each list contains 30 ideas.
@@ -56,13 +58,25 @@ Waterfall · Volcano · Glacier · Thunderstorm · Rainbow · Canyon · Coral re
 
 Let younger kids give short phrases if they struggle with single-word clues.
 
+![Easy Imposter Game words for kids including school bus, crayon, balloon, teddy bear, apple, and cookie](https://impostergameonline.store/images/imposter-game-words/easy-imposter-game-words.webp)
+
+*Simple words for kids and first-time players.*
+
 School bus · Crayon · Balloon · Teddy bear · Bicycle · Banana · Apple · Cookie · Pillow · Snowman · Sandcastle · Kite · Swing set · Bubble · Dinosaur · Puppy · Kitten · Goldfish · Butterfly · Fire truck · Toy car · Storybook · Pajamas · Soccer ball · Jumping jack · Picnic basket · Candy cane · Jigsaw puzzle · Glasses · Birthday cake
 
 ### Funny Imposter Game Words for Friends
 
+![Funny Imposter Game words including rubber chicken, lost sock, brain freeze, and dancing uncle](https://impostergameonline.store/images/imposter-game-words/funny-imposter-game-words.webp)
+
+*Funny word ideas for your next game night with friends.*
+
 Bad hair day · Brain freeze · Rubber chicken · Squeaky chair · Lost sock · Elevator music · Fake eyelashes · Dancing uncle · Runny nose · Inside joke · Glitter explosion · Crooked haircut · Clumsy waiter · Loud sneeze · Wrong number · Spilled milk · Banana peel · Awkward silence · Costume party · Karaoke night · Burnt toast · Oversized slippers · Sleep mask · Tickle fight · Food coma · Singing in the shower · Sock puppet · Plastic flamingo · Finger mustache · Joke book
 
 ### Hard Imposter Game Words for Experienced Players
+
+![Hard Imposter Game words including nostalgia, dilemma, perspective, suspense, paradox, and momentum](https://impostergameonline.store/images/imposter-game-words/hard-imposter-game-words.webp)
+
+*Abstract words that make giving clues more challenging.*
 
 Nostalgia · Suspense · Contradiction · Perspective · Metaphor · Dilemma · Imagination · Anticipation · Stereotype · Paradox · Ambiguity · Persistence · Reputation · Resilience · Intuition · Accountability · Gratitude · Hesitation · Serendipity · Hypothesis · Momentum · Surveillance · Diplomacy · Camouflage · Understatement · Sincerity · Detachment · Resentment · Equilibrium · Friction
 
@@ -128,6 +142,10 @@ First date · Movie marathon · Double date · Anniversary dinner · Surprise gi
 
 For this variation, have the host give each regular player the same word and the imposter a related one. For example, regular players get “coffee” while the imposter gets “tea.” A clue like “hot” could describe either drink.
 
+![Similar Imposter Game word pairs including coffee and tea, suitcase and duffel bag, and sunrise and sunset](https://impostergameonline.store/images/imposter-game-words/similar-imposter-word-pairs.webp)
+
+*Similar words make it harder to identify the imposter.*
+
 | Secret Word | Imposter Word |
 | --- | --- |
 | Coffee | Tea |
@@ -156,6 +174,10 @@ Our [free online Imposter Game](https://impostergameonline.store/) selects words
 ## How to Use Hints in an Imposter Game
 
 In a host-led round, you can give the imposter a private hint before the first clue. The hint should relate to the secret word without revealing it.
+
+![Imposter Game examples showing weather as a private hint for umbrella and snooze as a spoken clue for alarm clock](https://impostergameonline.store/images/imposter-game-words/imposter-game-hints-and-clues.webp)
+
+*A private hint helps the imposter, while a spoken clue helps the group identify suspicious answers.*
 
 | Secret Word | Private Hint |
 | --- | --- |
