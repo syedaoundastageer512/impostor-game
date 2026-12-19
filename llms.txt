@@ -8,6 +8,11 @@
 - [Homepage](https://impostergameonline.store/): the game, plus rules, strategies, word category ideas, and answers to common questions.
 - [Homepage in Markdown](https://impostergameonline.store/index.md): the same article content as plain Markdown, without the interactive game interface.
 
+## How to play
+
+- [How to Play the Imposter Game in 7 Easy Steps](https://impostergameonline.store/how-to-play-imposter-game/): the complete rules, from setup on one phone through clues, discussion, and voting, plus a worked example round, house rules for ties and scoring, playing without a phone or over a video call, and variations.
+- [How to play in Markdown](https://impostergameonline.store/how-to-play-imposter-game/index.md): the same guide as plain Markdown.
+
 ## Word lists
 
 - [750 Imposter Game Words: Easy, Funny, and Hard Ideas](https://impostergameonline.store/imposter-game-words/): 750 word and phrase ideas across 25 lists of 30, covering categories, difficulty levels, themed rounds, similar word pairs, hints, and example clues. These lists are for hosting your own rounds and may differ from the words built into the browser game.

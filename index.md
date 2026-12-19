@@ -63,6 +63,8 @@ Discuss everyone's clues and ask questions. Vote for the player you think is the
 
 Find out whether your group voted for the right person. Start another round with a new secret word.
 
+[Read the complete Imposter Game rules](https://impostergameonline.store/how-to-play-imposter-game/) for a full round, voting and scoring, and ways to play without a phone.
+
 ## Imposter Game Rules
 
 ### Player and Imposter Requirements
@@ -334,7 +336,7 @@ Food, animals, sports, movies, and everyday objects are good starting points. Ex
 
 Find more word ideas, rules, and strategies for your next game.
 
-- [How to Play the Imposter Game](https://impostergameonline.store/#how-to-play)
+- [How to Play the Imposter Game](https://impostergameonline.store/how-to-play-imposter-game/)
 - [Imposter Game Words and Categories](https://impostergameonline.store/imposter-game-words/)
 - [Funny Imposter Game Words](https://impostergameonline.store/#funny-words)
 - [Hard Imposter Game Words](https://impostergameonline.store/#hard-words)
