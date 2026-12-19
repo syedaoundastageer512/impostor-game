@@ -227,4 +227,6 @@ Our browser game selects words from your chosen categories. To use a specific wo
 
 Add your players, choose your categories, and start a round.
 
+New to the game? Start with [how to play the Imposter Game](https://impostergameonline.store/how-to-play-imposter-game/) in seven steps.
+
 [Play the Imposter Game online for free](https://impostergameonline.store/).
