@@ -1,5 +1,7 @@
 # How to Play the Imposter Game in 7 Easy Steps
 
+![How to play the Imposter Game in seven steps with secret word and imposter cards](https://impostergameonline.store/images/how-to-play-imposter-game/how-to-play-imposter-game.webp)
+
 > This is the Markdown version of https://impostergameonline.store/how-to-play-imposter-game/ . The playable game itself is interactive and runs at https://impostergameonline.store/#game-setup — it needs a browser with JavaScript, one shared device, and 3–12 players. No account and no download.
 
 Five people at the table know the secret word. You're the sixth. So far you've heard "ticket," "floor," and "butter." What would you say?
@@ -18,11 +20,19 @@ Open [https://impostergameonline.store/](https://impostergameonline.store/) and 
 
 Use whatever names you call each other. If both cousins answer to Alex, put in Alex R. and Alex M. You'll be glad you did when it's time to vote.
 
+![Imposter Game setup showing six players and the Add Player option](https://impostergameonline.store/images/how-to-play-imposter-game/add-players.webp)
+
+*Enter each player's name before starting the round.*
+
 ### 2. Pick a category
 
 Choose one or more from Everyday Things, Food and Drinks, Animals, Places, Movies and TV, Sports, Jobs, and Nature.
 
 For a family game, let the youngest reader pick. It's hard to tell whether a kid is bluffing or just has no idea what a mortgage is.
+
+![Imposter Game word categories with Food and Drinks selected](https://impostergameonline.store/images/how-to-play-imposter-game/pick-categories.webp)
+
+*Choose one or more categories for the secret word.*
 
 ### 3. Decide how much time you want
 
@@ -33,6 +43,10 @@ Leave the timer off while you're learning. Later, you can set it for 1, 2, 3, or
 The game picks a secret word and assigns one imposter. Look at the screen when it's your turn. Hide your role before you hand the phone to the next person.
 
 Watch out for the person leaning over your shoulder. This is a good time to turn down the screen brightness.
+
+![Secret word card showing popcorn beside the imposter role card](https://impostergameonline.store/images/how-to-play-imposter-game/secret-word-and-imposter.webp)
+
+*Check your role privately before passing the phone.*
 
 ### 5. Give your clue
 
@@ -59,6 +73,10 @@ Here's what the six players say, in order.
 - Liv says "noise."
 - Chris says "refill."
 
+![Six players giving clues for popcorn in an Imposter Game example round](https://impostergameonline.store/images/how-to-play-imposter-game/popcorn-clues.webp)
+
+*Which player's clue makes you suspicious?*
+
 Who gets your vote?
 
 Before you decide, here's how the discussion goes.
@@ -80,6 +98,10 @@ Sam wants to know why Chris said refill.
 Four people vote for Sam. The other two vote for Ben.
 
 Sam was the imposter. After "ticket" and "floor," he was thinking about movie theaters. Then Jules said "butter," and he took a pretty good guess.
+
+![Imposter Game voting results showing Sam with four votes and Ben with two](https://impostergameonline.store/images/how-to-play-imposter-game/voting-results.webp)
+
+*Four players voted for Sam and correctly identified the imposter.*
 
 If you thought of "bucket" at the start, you had the right idea. What hurt Sam was that he couldn't add much when Chris asked him about it. Ben had the oddest clue at the table and a perfectly good reason for it.
 
