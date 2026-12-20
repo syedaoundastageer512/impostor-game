@@ -339,6 +339,7 @@ Find more word ideas, rules, and strategies for your next game.
 - [How to Play the Imposter Game](https://impostergameonline.store/how-to-play-imposter-game/)
 - [Imposter Game Words and Categories](https://impostergameonline.store/imposter-game-words/)
 - [Imposter Game Questions](https://impostergameonline.store/imposter-game-questions/)
+- [Imposter Game Ideas](https://impostergameonline.store/imposter-game-ideas/)
 - [Funny Imposter Game Words](https://impostergameonline.store/#funny-words)
 - [Hard Imposter Game Words](https://impostergameonline.store/#hard-words)
 - [Imposter Game Rules](https://impostergameonline.store/#rules)

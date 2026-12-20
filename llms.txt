@@ -24,6 +24,11 @@
 - [Questions in Markdown](https://impostergameonline.store/imposter-game-questions/index.md): the full question lists as plain Markdown.
 - [Printable questions PDF](https://impostergameonline.store/printables/imposter-game-questions.pdf): all 250 questions as printable cards and host sheets, US Letter.
 
+## Ideas and variations
+
+- [35 Fun Imposter Game Ideas for Friends, Family, and Parties](https://impostergameonline.store/imposter-game-ideas/): 35 house-rule variations — beginner rounds, funny and creative challenges, hard rounds like double and reverse imposter, themed nights, ideas for kids, classrooms, offices, and big parties — plus custom round building, scoring, and a six-round 30-minute game night plan. These are house rules played with paper slips and a host where needed; custom modes, multiple imposters, drawing, and remote play aren't built into the browser game.
+- [Ideas in Markdown](https://impostergameonline.store/imposter-game-ideas/index.md): the full ideas guide as plain Markdown.
+
 ## How a round works
 
 1. Enter 3–12 player names on one shared device.
