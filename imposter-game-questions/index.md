@@ -494,6 +494,8 @@ That's an optional rule for the word game. Give a caught imposter one guess befo
 - [750 Imposter Game Words: Easy, Funny & Hard Ideas](https://impostergameonline.store/imposter-game-words/)
 - [How to Play the Imposter Game in 7 Easy Steps](https://impostergameonline.store/how-to-play-imposter-game/)
 
+For more ways to play, explore these [Imposter Game ideas for friends and family](https://impostergameonline.store/imposter-game-ideas/).
+
 ## Play the Imposter Game Online
 
 [Start a free game on one phone](https://impostergameonline.store/) with 3 to 12 players. Keep a few questions handy for the discussion before you vote.
