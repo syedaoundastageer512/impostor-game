@@ -185,6 +185,8 @@ If you'd rather draw, give everyone 15 seconds to sketch a clue without letters 
 
 For an elimination game, anyone voted out shows their card and leaves the round. If the imposter is still in, give fresh clues and vote again. The group wins by catching the imposter. The imposter wins by surviving until only two players remain.
 
+Once everyone knows the rules, try these [Imposter Game variations](https://impostergameonline.store/imposter-game-ideas/) for your next round.
+
 ### Can two people play?
 
 The usual vote takes at least three players. For two, draw a word card and give your partner either an honest clue or one for a different word. Your partner calls "truth" or "bluff." Show the card and switch roles.
