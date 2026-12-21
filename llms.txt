@@ -34,6 +34,11 @@
 - [How to Win the Imposter Game With 15 Smart Strategies](https://impostergameonline.store/how-to-win-imposter-game/): 15 strategies for both sides — bluffing without the word, giving clues friends recognize, and voting on evidence — plus a 12-word clue comparison, a six-player example round, group-size advice, variations, and common mistakes. Some variations use house rules, paper cards, or a separate game; the browser game is one shared device, one imposter, in person.
 - [Strategies in Markdown](https://impostergameonline.store/how-to-win-imposter-game/index.md): the full guide as plain Markdown.
 
+## Categories
+
+- [50 Imposter Game Categories With 500 Example Words](https://impostergameonline.store/imposter-game-categories/): 50 themed category lists of 10 words each — easy lists for kids, funny ones for friends, family-friendly themes, pop culture, American game night topics, and hard abstract rounds — plus how to pick a category for your group, whether the imposter should know it, making your own, three-round combinations, and printable category cards. These 50 categories are article lists for hosting your own rounds on paper; they aren't built into the browser game, which has eight built-in categories (Everyday Things, Food & Drinks, Animals, Places, Movies & TV, Sports, Jobs, and Nature).
+- [Categories in Markdown](https://impostergameonline.store/imposter-game-categories/index.md): the full category lists as plain Markdown.
+
 ## How a round works
 
 1. Enter 3–12 player names on one shared device.
