@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://impostergameonline.store/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://impostergameonline.store/imposter-game-words/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://impostergameonline.store/images/imposter-game-words/750-imposter-game-words.webp</image:loc>
       <image:title>750 Imposter Game words with easy, funny, and hard ideas for game night</image:title>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://impostergameonline.store/how-to-play-imposter-game/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://impostergameonline.store/images/how-to-play-imposter-game/how-to-play-imposter-game.webp</image:loc>
       <image:title>How to play the Imposter Game in seven steps with secret word and imposter cards</image:title>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://impostergameonline.store/imposter-game-ideas/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://impostergameonline.store/images/imposter-game-ideas/35-imposter-game-ideas.webp</image:loc>
       <image:title>35 Imposter Game ideas for parties, friends, and family game nights</image:title>
@@ -106,6 +106,22 @@
     <image:image>
       <image:loc>https://impostergameonline.store/images/imposter-game-ideas/six-round-game-night-plan.webp</image:loc>
       <image:title>30-minute Imposter Game night plan with six rounds, including speed, drawing, written clues, and forbidden words</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://impostergameonline.store/how-to-win-imposter-game/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-win-imposter-game/how-to-win-imposter-game.webp</image:loc>
+      <image:title>How to win the Imposter Game with 15 strategies, illustrated with a crowned mystery card and an eye card.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-win-imposter-game/imposter-game-clue-examples.webp</image:loc>
+      <image:title>Imposter game clue examples for pizza comparing good, pepperoni and crust as possible clues.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://impostergameonline.store/images/how-to-win-imposter-game/imposter-game-voting-strategy.webp</image:loc>
+      <image:title>Six players giving clues for the secret word bowling in an Imposter Game round.</image:title>
     </image:image>
   </url>
 </urlset>
