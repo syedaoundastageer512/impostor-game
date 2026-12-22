@@ -40,6 +40,8 @@
 - [Categories in Markdown](https://impostergameonline.store/imposter-game-categories/index.md): the full category lists as plain Markdown.
 - [300 Imposter Game Clues for 100 Secret Words](https://impostergameonline.store/imposter-game-clues/): 300 one-word clues (easy, clever, subtle) for 100 secret words across 10 categories, what makes a good clue, what to say as the imposter, three practice rounds, and a free printable PDF. These clues are article content for hosting your own rounds; they aren't built into the browser game and there is no hint mode in the game.
 - [Clues in Markdown](https://impostergameonline.store/imposter-game-clues/index.md): the full clue lists as plain Markdown.
+- [Imposter Game for Kids: How to Play and 150 Easy Words](https://impostergameonline.store/imposter-game-for-kids/): simple rules for ages 6 and up, 150 secret words by age across 15 themes, 30 similar word pairs, clue examples, three practice rounds, a 10-minute classroom activity, house-rule variations, and a free 10-page printable card PDF. These words, pairs, printable cards, and variations are article resources for family and classroom rounds; there is no built-in Kids Mode, picture-card mode, or remote multiplayer in the browser game, which is 3–12 players on one shared device.
+- [Kids guide in Markdown](https://impostergameonline.store/imposter-game-for-kids/index.md): the full kids guide as plain Markdown.
 
 ## How a round works
 
