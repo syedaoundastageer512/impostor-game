@@ -38,6 +38,8 @@
 
 - [50 Imposter Game Categories With 500 Example Words](https://impostergameonline.store/imposter-game-categories/): 50 themed category lists of 10 words each — easy lists for kids, funny ones for friends, family-friendly themes, pop culture, American game night topics, and hard abstract rounds — plus how to pick a category for your group, whether the imposter should know it, making your own, three-round combinations, and printable category cards. These 50 categories are article lists for hosting your own rounds on paper; they aren't built into the browser game, which has eight built-in categories (Everyday Things, Food & Drinks, Animals, Places, Movies & TV, Sports, Jobs, and Nature).
 - [Categories in Markdown](https://impostergameonline.store/imposter-game-categories/index.md): the full category lists as plain Markdown.
+- [300 Imposter Game Clues for 100 Secret Words](https://impostergameonline.store/imposter-game-clues/): 300 one-word clues (easy, clever, subtle) for 100 secret words across 10 categories, what makes a good clue, what to say as the imposter, three practice rounds, and a free printable PDF. These clues are article content for hosting your own rounds; they aren't built into the browser game and there is no hint mode in the game.
+- [Clues in Markdown](https://impostergameonline.store/imposter-game-clues/index.md): the full clue lists as plain Markdown.
 
 ## How a round works
 
