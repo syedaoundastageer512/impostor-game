@@ -46,6 +46,8 @@
 - [3 players guide in Markdown](https://impostergameonline.store/imposter-game-for-3-players/index.md): the full three-player guide as plain Markdown.
 - [NFL Imposter Game: 150 Football Words, Players and Clues](https://impostergameonline.store/nfl-imposter-game/): 150 football answers with 300 clue suggestions, all 32 NFL teams, 30 similar word pairs, three practice rounds, 10 variations, and a free 14-page printable card PDF. This is an independent fan activity with no affiliation with the NFL or its teams; the NFL-specific version uses printable cards and paper slips, and there is no dedicated NFL mode, NFL generator, or remote multiplayer in the browser game, whose Sports category covers multiple sports on one shared device.
 - [NFL guide in Markdown](https://impostergameonline.store/nfl-imposter-game/index.md): the full NFL guide as plain Markdown.
+- [Imposter Game With Hints: 150 Secret Words and 300 Hints](https://impostergameonline.store/imposter-game-with-hints/): 150 secret words across 10 categories, each with an easy and a hard private hint for the imposter, six hint types, three practice rounds, and a free 14-page printable card PDF. Hints are a manual house-rule variation using printable cards, paper slips, or a dealer's notes; there is no dedicated hint mode, automatic hint generator, or remote multiplayer in the browser game, which is 3–12 players on one shared device.
+- [Hints guide in Markdown](https://impostergameonline.store/imposter-game-with-hints/index.md): the full hints guide as plain Markdown.
 
 ## How a round works
 
