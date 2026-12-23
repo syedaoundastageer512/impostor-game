@@ -44,6 +44,8 @@
 - [Kids guide in Markdown](https://impostergameonline.store/imposter-game-for-kids/index.md): the full kids guide as plain Markdown.
 - [Imposter Game for 3 Players: How to Play With Friends](https://impostergameonline.store/imposter-game-for-3-players/): rules for exactly three players on one shared phone, voting examples and a 1–1–1 tie-breaker, 50 secret words with 100 one-word clues, three practice rounds, a no-host paper method, and house-rule variations. The tie-breaker, scoring, paper method, and variations are house rules; the browser game itself supports 3–12 players on one shared device with no remote multiplayer rooms.
 - [3 players guide in Markdown](https://impostergameonline.store/imposter-game-for-3-players/index.md): the full three-player guide as plain Markdown.
+- [NFL Imposter Game: 150 Football Words, Players and Clues](https://impostergameonline.store/nfl-imposter-game/): 150 football answers with 300 clue suggestions, all 32 NFL teams, 30 similar word pairs, three practice rounds, 10 variations, and a free 14-page printable card PDF. This is an independent fan activity with no affiliation with the NFL or its teams; the NFL-specific version uses printable cards and paper slips, and there is no dedicated NFL mode, NFL generator, or remote multiplayer in the browser game, whose Sports category covers multiple sports on one shared device.
+- [NFL guide in Markdown](https://impostergameonline.store/nfl-imposter-game/index.md): the full NFL guide as plain Markdown.
 
 ## How a round works
 
