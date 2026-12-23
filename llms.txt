@@ -81,3 +81,5 @@
 
 - [Sitemap](https://impostergameonline.store/sitemap.xml): all public pages.
 - [Robots](https://impostergameonline.store/robots.txt): crawling rules.
+- [Soccer Imposter Game: 150 Soccer Words, Players and 300 Clues](https://impostergameonline.store/soccer-imposter/): 150 soccer answers across 12 categories with 300 clue suggestions, MLS and NWSL teams, USMNT and USWNT coverage, international clubs and legends, 30 similar word pairs, three practice rounds, 10 variations, and a free 14-page printable card PDF. The soccer-specific version uses printable cards and manual house rules; there is no dedicated soccer mode, soccer player generator, or remote multiplayer in the browser game, whose Sports category covers multiple sports on one shared device, and no official affiliation with FIFA, UEFA, MLS, NWSL, or U.S. Soccer.
+- [Soccer guide in Markdown](https://impostergameonline.store/soccer-imposter/index.md): the full soccer guide as plain Markdown.
