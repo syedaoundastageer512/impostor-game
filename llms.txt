@@ -87,3 +87,6 @@
 - [Custom guide in Markdown](https://impostergameonline.store/custom-imposter-game/index.md): the full custom guide as plain Markdown.
 - [Imposter Game Generator](https://impostergameonline.store/imposter-game-generator/): a free standalone tool page to generate random secret words from 150 words in 10 categories with 300 easy and hard hints, enter custom word lists, and deal private roles to 3–12 players on one shared device. Custom entries stay in the page session and are not sent to a server or analytics. This generator is separate from the homepage game.
 - [Generator in Markdown](https://impostergameonline.store/imposter-game-generator/index.md): summary of the generator tool and its categories.
+
+- [NBA Imposter Game](https://impostergameonline.store/nba-imposter-game/): 150 NBA players with 300 clues, 30 teams, 50 basketball words, five practice rounds and an embedded pass-and-play generator for 3–12 players on one shared device, plus a 28-page printable PDF. Independent fan game, no NBA affiliation, no remote multiplayer.
+- [NBA guide in Markdown](https://impostergameonline.store/nba-imposter-game/index.md): the full guide as plain Markdown.
