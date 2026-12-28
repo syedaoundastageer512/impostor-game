@@ -90,3 +90,6 @@
 
 - [NBA Imposter Game](https://impostergameonline.store/nba-imposter-game/): 150 NBA players with 300 clues, 30 teams, 50 basketball words, five practice rounds and an embedded pass-and-play generator for 3–12 players on one shared device, plus a 28-page printable PDF. Independent fan game, no NBA affiliation, no remote multiplayer.
 - [NBA guide in Markdown](https://impostergameonline.store/nba-imposter-game/index.md): the full guide as plain Markdown.
+
+- [Sports Imposter Game](https://impostergameonline.store/sports-imposter-game/): 200 sports words with 400 clues across 10 categories, 50 similar word pairs, five practice rounds and an embedded pass-and-play generator for 3–12 players on one shared device, plus a 33-page printable PDF. Independent fan game, no league affiliation, no remote multiplayer.
+- [Sports guide in Markdown](https://impostergameonline.store/sports-imposter-game/index.md): the full guide as plain Markdown.
