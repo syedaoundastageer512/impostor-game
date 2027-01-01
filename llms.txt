@@ -99,3 +99,6 @@
 
 - [Imposter Drawing Game: Play Online With 300 Drawing Ideas](https://impostergameonline.store/imposter-drawing-game/): 300 drawing prompts (100 easy, 100 medium, 100 hard) with 600 visual clues, 300 category hints, 100 similar word pairs, 50 funny drawing sentences, 30 discussion questions, an embedded pass-and-play drawing game for 3–12 players on one shared device with secret roles, canvas, voting and scoring, and a free 57-page printable PDF. Local single-device play only; no online multiplayer, rooms or codes.
 - [Drawing guide in Markdown](https://impostergameonline.store/imposter-drawing-game/index.md): the full drawing guide as plain Markdown.
+
+- [35 Best Games Like Imposter to Play With Friends](https://impostergameonline.store/games-like-imposter/): 35 party-game alternatives compared by group size, time, cost, gear and difficulty, with an embedded Game Finder filtering by players, time, setting, budget and more, plus a free 17-page printable PDF.
+- [Games Like Imposter guide in Markdown](https://impostergameonline.store/games-like-imposter/index.md): the full guide as plain Markdown.
